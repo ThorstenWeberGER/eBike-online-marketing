@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>ebike-online-marketing hero banner</title>
+<!--
+  Source for docs/hero-banner.png. Regenerate with:
+      python docs/render_banner.py
+  (renders this file at 1200x420 CSS px, 2x scale -> 2400x840 PNG)
+
+  Message: one Looker Studio dashboard shows a bike leasing company how each
+  marketing channel performs. Six BigQuery SQL scripts feed it: one main model
+  and three side models. The right side is the real dashboard
+  (Images/dashboard_1.png, page 1), not a mock-up.
+
+  Colours come from the Taunus Bike logo and the dashboard itself:
+  green = the brand and the dashboard header, lime = the "paid" channel,
+  teal = the arrow in the logo.
+-->
+<style>
+  :root {
+    --ground: #090d0b;
+    --ink: #e6e9ef;
+    --ink-soft: #a3acbb;
+    --line: #26332b;
+    --green: #16923a;
+    --green-bright: #5ccf72;
+    --lime: #a6d94a;
+    --lime-soft: #d3efa6;
+    --teal: #1fb5a6;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  html, body { width: 1200px; height: 420px; }
+  body {
+    font-family: "Inter", "Segoe UI", sans-serif;
+    color: var(--ink);
+    -webkit-font-smoothing: antialiased;
+    background:
+      radial-gradient(640px 420px at 82% 44%, rgba(22,146,58,.30) 0%, rgba(22,146,58,0) 66%),
+      radial-gradient(460px 300px at 100% 100%, rgba(31,181,166,.18) 0%, rgba(31,181,166,0) 70%),
+      radial-gradient(520px 360px at 4% 8%, rgba(166,217,74,.07) 0%, rgba(166,217,74,0) 70%),
+      linear-gradient(135deg, #060907 0%, #090d0b 55%, #0b140f 100%);
+  }
+  .banner {
+    width: 1200px; height: 420px; position: relative; overflow: hidden;
+    display: grid; grid-template-columns: 560px 1fr; align-items: center;
+    padding-left: 60px;
+  }
+  /* faint dot grid, like the canvas behind the BigQuery pipeline view */
+  .banner::before {
+    content: ""; position: absolute; inset: 0;
+    background-image: radial-gradient(rgba(230,233,239,.16) 1px, transparent 1.2px);
+    background-size: 18px 18px;
+    mask-image: linear-gradient(100deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,0) 48%);
+    -webkit-mask-image: linear-gradient(100deg, rgba(0,0,0,.9) 0%, rgba(0,0,0,0) 48%);
+  }
+  .copy { position: relative; z-index: 2; max-width: 520px; }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 9px;
+    font-size: 12px; font-weight: 700; letter-spacing: .16em; text-transform: uppercase;
+    color: var(--green-bright);
+    background: rgba(22,146,58,.14);
+    border: 1px solid rgba(92,207,114,.42);
+    border-radius: 999px; padding: 7px 15px 7px 11px; margin-bottom: 18px;
+  }
+  .eyebrow .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--green-bright); box-shadow: 0 0 9px var(--green-bright); }
+  h1 {
+    font-weight: 800; font-size: 58px; line-height: 1.0; letter-spacing: -1.6px;
+    color: #f5f7fb;
+  }
+  h1 span { color: var(--green-bright); }
+  .tagline { margin-top: 14px; font-size: 24px; line-height: 1.25; font-weight: 500; color: var(--ink); letter-spacing: -.2px; }
+  .tagline em { font-style: normal; color: var(--lime-soft); }
+  .sub { margin-top: 12px; font-size: 16px; line-height: 1.5; color: var(--ink-soft); max-width: 470px; }
+  .chips { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 20px; }
+  .chip {
+    font-family: "JetBrains Mono", Consolas, monospace; font-size: 12.5px; color: var(--ink);
+    border: 1px solid var(--line); background: rgba(16,24,19,.85);
+    border-radius: 6px; padding: 5px 9px;
+  }
+  .chip b { color: var(--lime); font-weight: 600; }
+
+  .stage { position: relative; height: 420px; perspective: 1500px; z-index: 1; }
+  .page {
+    position: absolute; left: 40px; top: 32px; width: 640px;
+    transform: rotateY(-17deg) rotateX(5deg) rotateZ(-1deg);
+    transform-origin: 0% 50%;
+    border-radius: 8px; overflow: hidden;
+    border: 1px solid rgba(255,255,255,.10);
+    box-shadow: 0 40px 90px rgba(0,0,0,.7), 0 0 70px rgba(22,146,58,.30);
+    mask-image: linear-gradient(180deg, #000 70%, rgba(0,0,0,0) 100%);
+    -webkit-mask-image: linear-gradient(180deg, #000 70%, rgba(0,0,0,0) 100%);
+  }
+  .page img { display: block; width: 100%; }
+</style>
+</head>
+<body>
+  <div class="banner">
+    <div class="copy">
+      <div class="eyebrow"><span class="dot"></span>Taunus Bike Leasing</div>
+      <h1>Online marketing <span>dashboard</span></h1>
+      <p class="tagline">Marketing results <em>per channel</em>, on one page.</p>
+      <p class="sub">SQL in BigQuery builds one main model for trends over time and three side models for specific questions. A scheduled pipeline runs the scripts in order.</p>
+      <div class="chips">
+        <span class="chip"><b>6</b> SQL scripts</span>
+        <span class="chip"><b>4</b> data models</span>
+        <span class="chip"><b>BigQuery</b> + <b>Looker</b> Studio</span>
+      </div>
+    </div>
+    <div class="stage">
+      <div class="page"><img src="../Images/dashboard_1.png" alt=""></div>
+    </div>
+  </div>
+</body>
+</html>

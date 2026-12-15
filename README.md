@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="Images/taunus_bike_leasing_wideformat.jpg" alt="Taunus Bike Leasing" style="max-height: 200px;">
-</p>
+![Online marketing dashboard for Taunus Bike Leasing: marketing results per channel on one page. Six BigQuery SQL scripts build one main model and three side models, and a scheduled pipeline runs them. The right side shows page 1 of the real Looker Studio dashboard](docs/hero-banner.png)
+
 <h1 align="center">Online Marketing Performance Dashboard</h1>
 
 <br><br>Enjoy reading, let me know what you think and connect on [Linkedin](https://www.linkedin.com/in/thorweber)
