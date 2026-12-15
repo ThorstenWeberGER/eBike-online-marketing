@@ -1,6 +1,5 @@
-<p align="center">
-  <img src="Images/taunus_bike_leasing_wideformat.jpg" alt="Taunus Bike Leasing" style="max-height: 200px;">
-</p>
+![Online marketing dashboard for Taunus Bike Leasing: marketing results per channel on one page. Six BigQuery SQL scripts build one main model and three side models, and a scheduled pipeline runs them. The right side shows page 1 of the real Looker Studio dashboard](docs/hero-banner.png)
+
 <h1 align="center">Online Marketing Performance Dashboard</h1>
 
 I built a real-time KPI dashboard on Google Cloud Platform that guides a bike leasing company's online marketing decisions. One main data model and three side models keep the dashboard fast, and a scheduled BigQuery pipeline keeps it up to date.
