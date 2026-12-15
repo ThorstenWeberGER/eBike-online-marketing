@@ -37,7 +37,7 @@ The pipeline feature of BigQuery is a great way to support your work visually. Y
 
 ## Skills built
 
-* Created three separate **data models** that suit the different business questions, and cleaned and transformed the data
+* Created four separate **data models** (one main model and three side models) that suit the different business questions, and cleaned and transformed the data
 * Applied **best practices** to a three-layer data model (stage, integration, consumer)
 * Engineered **features** for basic marketing analytics, such as conversion rate and ROAS
 * Designed and built a **clean, interactive dashboard**
