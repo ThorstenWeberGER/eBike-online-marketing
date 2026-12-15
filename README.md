@@ -52,7 +52,7 @@ Using Google Cloud Platform for the first time was an eye opener for me. It is e
 * `CREATE OR REPLACE`: for smooth development cycles.
 * `UNNEST`: to handle nested data.
 * `QUALIFY`: to filter window functions without messy subqueries.
-* `_TABLE_SUFFIX`: to cut query costs on partitioned tables.
+* `_TABLE_SUFFIX`: to cut query costs on sharded (wildcard) tables.
 * `SAFE.`: to make your data pipelines error-proof.
 * `IF()`: for fast conditional logic.
 
